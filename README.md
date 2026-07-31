@@ -183,6 +183,7 @@ The fastest-moving corner of the field in 2026: autonomous and semi-autonomous s
 ### Writing Assistants
 
 - [Grammarly](https://www.grammarly.com/) - Grammar and style checker with GrammarlyGO AI and tone detection.
+- [Humanize-Text](https://github.com/lynote-ai/humanize-text) - Open-source Python toolkit for multi-stage rewriting of AI-assisted drafts.
 - [Jasper](https://www.jasper.ai/) - Content generation tool for marketing teams.
 - [Copy.ai](https://www.copy.ai/) - Copywriting assistant with workflows.
 - [Writesonic](https://writesonic.com/) - AI writing tool with SEO optimization and Chatsonic AI assistant.
